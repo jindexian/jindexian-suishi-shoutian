@@ -1,0 +1,27 @@
+/* ——— 离线国风字体：本地 woff2，断网 100% 可用，无任何外部 CDN ——— */
+
+@font-face {
+  font-family: 'Ma Shan Zheng';
+  src: url('./assets/fonts/MaShanZheng-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'ZCOOL XiaoWei';
+  src: url('./assets/fonts/ZCOOLXiaoWei-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* 补字切片：仅收录两款艺术字体都缺的「栻」（U+683B，张栻，立春古诗作者）。 */
+@font-face {
+  font-family: 'Noto Serif SC Supplement';
+  src: url('./assets/fonts/NotoSerifSC-supplement.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+683B;
+}
